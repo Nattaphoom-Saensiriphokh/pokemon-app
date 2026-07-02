@@ -1,36 +1,128 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pokemon App
 
-## Getting Started
+เว็บไซต์แสดงข้อมูล Pokémon โดยใช้ข้อมูลจาก PokeAPI พัฒนาด้วย Next.js และ Material UI
 
-First, run the development server:
+---
+
+## ผู้พัฒนา
+
+- ชื่อ: นายณัฐภูมิ แสนศิริโภค
+- รหัสนักศึกษา: 673450189-9
+
+---
+
+## รายวิชา
+
+Front-end Web Programming
+
+---
+
+## หลักสูตร
+
+วิทยาการคอมพิวเตอร์
+
+---
+
+## มหาวิทยาลัย
+
+มหาวิทยาลัยขอนแก่น วิทยาเขตหนองคาย
+
+---
+
+# Features
+
+- แสดงรายชื่อ Pokémon ทั้งหมด 1351 ตัว
+- โหลดข้อมูลแบบ Load More (Pagination)
+- แสดงรายละเอียด Pokémon
+  - รูปภาพ
+  - ชื่อ
+  - ประเภท (Type)
+  - Base Stats
+  - Evolution Chain
+  - Pokémon Cry
+- ใช้ Material UI
+- ใช้ React Skeleton ระหว่างโหลดข้อมูล
+- Responsive Design
+- หน้า About This Project
+
+---
+
+# Technology
+
+- Next.js 16
+- React
+- TypeScript
+- Material UI (MUI)
+- PokeAPI
+- Vercel
+
+---
+
+# API
+
+https://pokeapi.co/
+
+---
+
+# Installation
 
 ```bash
+git clone https://github.com/Nattaphoom-Saensiriphokh/Pokeball.git
+
+cd Pokeball
+
+npm install
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+# Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# GitHub Repository
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+[https://github.com/Nattaphoom-Saensiriphokh/Pokeball](https://github.com/Nattaphoom-Saensiriphokh/pokemon-app)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+# Live Demo
+
+[https://xxxxxxxx.vercel.app](https://pokemon-app-two-dun.vercel.app/)
+
+---
+
+# Screenshots
+
+## Home
+
+<img width="1919" height="945" alt="image" src="https://github.com/user-attachments/assets/70d8a3a5-1b59-451a-bb6b-7ccbd9e79183" />
+
+## Pokemon Detail
+
+<img width="978" height="946" alt="image" src="https://github.com/user-attachments/assets/90a7e961-2ce5-4c03-94f8-cfa68bbdd9a7" />
+
+
+## About This Project
+
+<img width="909" height="824" alt="image" src="https://github.com/user-attachments/assets/1667ffb6-a985-43c7-809f-e68dbc8c87b5" />
+
+---
+
+# เครดิต
+
+ข้อมูลทั้งหมดมาจาก
+
+https://pokeapi.co/
