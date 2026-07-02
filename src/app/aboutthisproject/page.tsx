@@ -115,11 +115,11 @@ export default function AboutPage() {
 
             <Typography>
               <a
-                href="https://github.com/Nattaphoom-Saensiriphokh?tab=repositories"
+                href="https://github.com/Nattaphoom-Saensiriphokh/pokemon-app"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                https://github.com/Nattaphoom-Saensiriphokh?tab=repositories
+                https://github.com/Nattaphoom-Saensiriphokh/pokemon-app
               </a>
             </Typography>
 
